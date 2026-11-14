@@ -155,8 +155,8 @@ if RIORDINO[1]:
     print(_("Non spostati, perché nella sottocartella c'è già un file con lo stesso nome: {elenco}.").format(elenco=", ".join(RIORDINO[1])))
 
 # QC Costanti
-VERSION = "8.1.1"
-RELEASE_DATE = "2026-09-24"
+VERSION = "8.1.2"
+RELEASE_DATE = "2026-11-14"
 # Tetto unico della velocita' per tutta l'applicazione, uguale a quello che
 # CWzator V10 accetta. Prima ce n'erano quattro diversi, e il piu' basso, 85,
 # era quello che chi riceve veloce incontrava per primo.
@@ -4034,6 +4034,13 @@ def controlla_aggiornamenti():
     api_url = "https://api.github.com/repos/GabrieleBattaglia/cwapu/releases/latest"
     print(_("Ricerca aggiornamenti in corso..."))
     has_update, new_ver, dl_url, note_release = update_checker(VERSION, api_url, cartella_log=DATA_PATH)
+    if not has_update and new_ver is None:
+        # Senza il tag il confronto non c'e' stato: niente rete, il limite
+        # orario di GitHub, un guasto scritto nel log, o, dalla V284 di
+        # GBUtils, una versione che non si legge. Fino alla 8.1.1 CWapu diceva
+        # lo stesso che questa era l'ultima versione.
+        print(_("Controllo aggiornamenti non riuscito, si prosegue."))
+        return
     if not has_update:
         print(_("Hai gia' l'ultima versione disponibile ({ver})!").format(ver=VERSION))
         return

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-09-24 14:43+0200\n"
+"POT-Creation-Date: 2026-11-14 10:34+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -516,7 +516,7 @@ msgid ""
 "Wave: {}, MS: {overall_ms}, FS: {}."
 msgstr ""
 
-#: cwapu.py:1592 cwapu.py:4198
+#: cwapu.py:1592 cwapu.py:4205
 msgid "no"
 msgstr ""
 
@@ -534,12 +534,12 @@ msgid ""
 "{y_custom_set_display}"
 msgstr ""
 
-#: cwapu.py:1602 cwapu.py:4201
+#: cwapu.py:1602 cwapu.py:4208
 #, python-brace-format
 msgid "\tUscita audio: {uscita}."
 msgstr ""
 
-#: cwapu.py:1604 cwapu.py:4203
+#: cwapu.py:1604 cwapu.py:4210
 msgid ""
 "Uscita audio salvata non trovata oggi: lascio scegliere a CWapu, e la "
 "riprovo al prossimo avvio."
@@ -1417,109 +1417,113 @@ msgstr ""
 msgid "Ricerca aggiornamenti in corso..."
 msgstr ""
 
-#: cwapu.py:4038
+#: cwapu.py:4042
+msgid "Controllo aggiornamenti non riuscito, si prosegue."
+msgstr ""
+
+#: cwapu.py:4045
 #, python-brace-format
 msgid "Hai gia' l'ultima versione disponibile ({ver})!"
 msgstr ""
 
-#: cwapu.py:4040
+#: cwapu.py:4047
 msgid ""
 "\n"
 "Aggiornamento disponibile."
 msgstr ""
 
-#: cwapu.py:4041
+#: cwapu.py:4048
 #, python-brace-format
 msgid "E' disponibile la nuova versione {new_ver}! (Attuale: {curr_ver})"
 msgstr ""
 
-#: cwapu.py:4043
+#: cwapu.py:4050
 msgid "Novita' di questa versione:"
 msgstr ""
 
-#: cwapu.py:4046
+#: cwapu.py:4053
 msgid ""
 "I file di installazione non sono ancora pronti per il download.\n"
 "\tRiprova piu' tardi."
 msgstr ""
 
-#: cwapu.py:4048
+#: cwapu.py:4055
 msgid ""
 "Desideri scaricare e installare l'aggiornamento ora? (INVIO per si', ESC "
 "per ignorare): "
 msgstr ""
 
-#: cwapu.py:4049
+#: cwapu.py:4056
 msgid "Download dell'aggiornamento in corso. Attendere prego..."
 msgstr ""
 
-#: cwapu.py:4051
+#: cwapu.py:4058
 msgid "Aggiornamento pronto. CWapu si chiudera' per l'installazione..."
 msgstr ""
 
-#: cwapu.py:4054
+#: cwapu.py:4061
 msgid "Si e' verificato un errore durante la preparazione dell'aggiornamento."
 msgstr ""
 
-#: cwapu.py:4084
+#: cwapu.py:4091
 #, python-brace-format
 msgid "Copia della guida non riuscita: {errore}"
 msgstr ""
 
-#: cwapu.py:4097
+#: cwapu.py:4104
 #, python-brace-format
 msgid "Guida non trovata: manca il file {nome}."
 msgstr ""
 
-#: cwapu.py:4104
+#: cwapu.py:4111
 #, python-brace-format
 msgid "Apro la guida nel browser: {percorso}"
 msgstr ""
 
-#: cwapu.py:4112
+#: cwapu.py:4119
 #, python-brace-format
 msgid "Errore aprendo il browser: {errore}"
 msgstr ""
 
-#: cwapu.py:4114
+#: cwapu.py:4121
 msgid ""
 "Non sono riuscita ad aprire il browser.\n"
 "\tPuoi aprire il file a mano dal percorso qui sopra."
 msgstr ""
 
-#: cwapu.py:4121
+#: cwapu.py:4128
 msgid "Preparo le statistiche, un momento..."
 msgstr ""
 
-#: cwapu.py:4129
+#: cwapu.py:4136
 #, python-brace-format
 msgid "Report Timeline per {category_name}"
 msgstr ""
 
-#: cwapu.py:4131
+#: cwapu.py:4138
 #, python-brace-format
 msgid "Fine del report. Bye da CWapu {version}"
 msgstr ""
 
-#: cwapu.py:4134
+#: cwapu.py:4141
 msgid "Invio per salvare, Esc per proseguire..."
 msgstr ""
 
-#: cwapu.py:4142
+#: cwapu.py:4149
 #, python-brace-format
 msgid ""
 "\n"
 "Report salvato con successo in: {}"
 msgstr ""
 
-#: cwapu.py:4145
+#: cwapu.py:4152
 #, python-brace-format
 msgid ""
 "\n"
 "Errore durante il salvataggio del file: {}"
 msgstr ""
 
-#: cwapu.py:4183
+#: cwapu.py:4190
 #, python-brace-format
 msgid ""
 "\n"
@@ -1528,7 +1532,7 @@ msgid ""
 "\t\tLancio app: {count}. Scrivi 'm' per il menu."
 msgstr ""
 
-#: cwapu.py:4188
+#: cwapu.py:4195
 #, python-brace-format
 msgid ""
 "\tWPM: {overall_speed}, Hz: {overall_pitch}, Volume: {}\n"
@@ -1536,15 +1540,15 @@ msgid ""
 "Wave: {}, MS: {overall_ms}, FS: {}."
 msgstr ""
 
-#: cwapu.py:4210
+#: cwapu.py:4217
 msgid "Non è un comando!"
 msgstr ""
 
-#: cwapu.py:4224
+#: cwapu.py:4231
 msgid "vuoti"
 msgstr ""
 
-#: cwapu.py:4254
+#: cwapu.py:4261
 msgid "hpe cuagn - 73 de IZ4APU - Gabe in Bologna, JN54pl."
 msgstr ""
 

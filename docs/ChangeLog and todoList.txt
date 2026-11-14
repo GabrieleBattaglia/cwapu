@@ -2,6 +2,8 @@ CWapu WHATSNEW AND TODO
 Cio' che resta da fare sta fra le issue aperte del repository, non qui.
 
 ChangeLog:
+	8.1.2 (2026-11-14)
+		+ Quando il controllo degli aggiornamenti non riesce, per esempio senza rete o con il limite orario di GitHub, CWapu dice Controllo aggiornamenti non riuscito, si prosegue. Fino alla 8.1.1 diceva lo stesso che avevi l'ultima versione. Con GBUtils V284 il caso comprende anche una versione pubblicata che non si legge. Dalla revisione di GBUtils del 14 novembre 2026.
 	8.1.1 (2026-09-24), pubblicata su GitHub il 2026-09-24 con l'archivio allegato per l'auto updater.
 		+ Con la propagazione bassa i cali del QSB sono un poco piu' lenti, come nelle propagazioni scarse: a 0 la banda dell'evanescenza e' quattro decimi di quella a 50, invece della meta'. Da 50 in su non cambia niente. Richiesta di Gabriele dal collaudo.
 	8.1.0 (2026-09-24)
