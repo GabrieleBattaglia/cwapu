@@ -1,10 +1,10 @@
 {
     "app_info": {
-        "launch_count": 550
+        "launch_count": 553
     },
     "overall_settings": {
         "app_language": "it",
-        "speed": 36,
+        "speed": 30,
         "pitch": 600,
         "dashes": 30,
         "spaces": 50,
@@ -19,11 +19,11 @@
         "contest_call": "P55L"
     },
     "rxing_stats_words": {
-        "total_calls": 26919,
-        "sessions": 564,
-        "total_correct": 16437,
-        "total_wrong_items": 10480,
-        "total_time_seconds": 157584.295236
+        "total_calls": 27005,
+        "sessions": 566,
+        "total_correct": 16480,
+        "total_wrong_items": 10523,
+        "total_time_seconds": 158163.84039
     },
     "rxing_stats_chars": {
         "total_calls": 2233,
@@ -40,11 +40,11 @@
         "total_time_seconds": 14932.744676000002
     },
     "rxing_stats_contest": {
-        "total_calls": 124,
-        "sessions": 10,
-        "total_correct": 118,
-        "total_wrong_items": 6,
-        "total_time_seconds": 5056.301383
+        "total_calls": 146,
+        "sessions": 11,
+        "total_correct": 137,
+        "total_wrong_items": 9,
+        "total_time_seconds": 5960.310727
     },
     "counting_stats": {
         "exercise_number": 100
@@ -53,13 +53,13 @@
         "qrn": true,
         "qrm": true,
         "qrm_massime": 2,
-        "qsb": true,
+        "qsb": false,
         "flutter": true,
-        "sbadati": false,
+        "sbadati": true,
         "pileup": true,
         "pileup_massime": 12,
         "propagazione": 75,
-        "stereo": 50,
+        "stereo": 0,
         "banda": 600,
         "tasto_verticale": true,
         "tasto_probabilita": 60,
@@ -74,14 +74,14 @@
         "scambio_incremento": 50
     },
     "rx_menu_switcher_states": {
-        "parole": true,
+        "parole": false,
         "lettere": false,
         "numeri": false,
         "lettere e numeri": false,
         "simboli": false,
         "qrz": false,
         "custom": false,
-        "contest": false,
+        "contest": true,
         "parole_filter_min": 1,
         "parole_filter_max": 8,
         "custom_set_string": "abc"
@@ -91,7 +91,7 @@
         "report_interval": 3000
     },
     "historical_rx_data_words": {
-        "chars_since_last_report": 2041,
+        "chars_since_last_report": 2642,
         "sessions_log": [
             {
                 "timestamp_iso": "2025-08-01T18:59:51.327786",
@@ -53695,6 +53695,452 @@
                     "z": 2,
                     "q": 1
                 }
+            },
+            {
+                "timestamp_iso": "2026-11-19T22:34:21.395838",
+                "duration_seconds": 185.718901,
+                "rwpm_min": 32,
+                "rwpm_max": 42,
+                "rwpm_avg": 36.9375,
+                "items_sent_session": 30,
+                "items_correct_session": 16,
+                "item_details": [
+                    {
+                        "rwpm": 36,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 35,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 36,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 35,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 34,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 33,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 32,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 33,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 34,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 33,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 34,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 35,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 36,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 37,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 36,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 37,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 38,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 39,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 40,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 41,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 42,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 41,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 42,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 41,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 40,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 41,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 42,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 41,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 40,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 39,
+                        "correct": false
+                    }
+                ],
+                "chars_sent_session": 208,
+                "errors_detail_session": {
+                    "s": 3,
+                    "r": 4,
+                    "i": 6,
+                    "d": 3,
+                    "e": 6,
+                    "n": 3,
+                    "m": 1,
+                    "a": 3,
+                    "t": 2,
+                    "p": 1
+                },
+                "total_errors_chars_session": 32,
+                "sent_chars_detail_session": {
+                    "k": 1,
+                    "e": 22,
+                    "t": 17,
+                    "c": 9,
+                    "h": 2,
+                    "u": 4,
+                    "p": 4,
+                    "s": 13,
+                    "a": 26,
+                    "l": 7,
+                    "z": 3,
+                    "o": 14,
+                    "r": 16,
+                    "i": 30,
+                    "d": 6,
+                    "b": 2,
+                    "n": 11,
+                    "m": 9,
+                    "g": 6,
+                    "ò": 1,
+                    "v": 3,
+                    "f": 2
+                }
+            },
+            {
+                "timestamp_iso": "2026-11-26T12:42:02.322625",
+                "duration_seconds": 393.826253,
+                "rwpm_min": 37,
+                "rwpm_max": 49,
+                "rwpm_avg": 41.7037037037037,
+                "items_sent_session": 56,
+                "items_correct_session": 27,
+                "item_details": [
+                    {
+                        "rwpm": 38,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 37,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 38,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 37,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 38,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 39,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 40,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 39,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 40,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 41,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 40,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 41,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 42,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 43,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 42,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 41,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 40,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 41,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 42,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 43,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 42,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 43,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 44,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 45,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 44,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 43,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 44,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 43,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 44,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 45,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 46,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 47,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 48,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 49,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 48,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 47,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 48,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 47,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 46,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 45,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 44,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 43,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 42,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 41,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 42,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 41,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 40,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 39,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 40,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 41,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 40,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 39,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 38,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 39,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 38,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 37,
+                        "correct": false
+                    }
+                ],
+                "chars_sent_session": 393,
+                "errors_detail_session": {
+                    "i": 16,
+                    "n": 3,
+                    "r": 2,
+                    "e": 10,
+                    "z": 1,
+                    "l": 5,
+                    "a": 8,
+                    "s": 7,
+                    "g": 2,
+                    "m": 4,
+                    "d": 1,
+                    "o": 4,
+                    "t": 9,
+                    "u": 1
+                },
+                "total_errors_chars_session": 73,
+                "sent_chars_detail_session": {
+                    "l": 17,
+                    "i": 54,
+                    "b": 10,
+                    "r": 27,
+                    "e": 34,
+                    "p": 16,
+                    "o": 32,
+                    "t": 33,
+                    "a": 53,
+                    "m": 13,
+                    "s": 23,
+                    "z": 6,
+                    "c": 19,
+                    "u": 10,
+                    "n": 13,
+                    "f": 5,
+                    "ì": 1,
+                    "g": 14,
+                    "ò": 2,
+                    "q": 1,
+                    "d": 6,
+                    "v": 4
+                }
             }
         ],
         "historical_reports": [
@@ -74401,7 +74847,7 @@
         "historical_reports": []
     },
     "historical_rx_data_contest": {
-        "chars_since_last_report": 1168,
+        "chars_since_last_report": 1376,
         "sessions_log": [
             {
                 "timestamp_iso": "2026-09-24T13:26:25.592367",
@@ -75586,6 +76032,173 @@
                     "pileup_massime": 12,
                     "propagazione": 75,
                     "stereo": 50,
+                    "banda": 600,
+                    "tasto_verticale": true,
+                    "tasto_probabilita": 60,
+                    "tasto_l_min": 25,
+                    "tasto_l_max": 45,
+                    "tasto_s_min": 42,
+                    "tasto_s_max": 80,
+                    "tasto_p_min": 24,
+                    "tasto_p_max": 50,
+                    "scambio_veloce": true,
+                    "scambio_probabilita": 75,
+                    "scambio_incremento": 50
+                }
+            },
+            {
+                "timestamp_iso": "2026-11-26T18:06:38.389607",
+                "duration_seconds": 900.03503,
+                "rwpm_min": 22.083113356965082,
+                "rwpm_max": 37.64652776798182,
+                "rwpm_avg": 28.47656064297918,
+                "items_sent_session": 22,
+                "items_correct_session": 19,
+                "item_details": [
+                    {
+                        "rwpm": 25.87041189661277,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 32,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 37,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 28,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 24.75750577367205,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 27.350427350427353,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 31,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 26.33806091606603,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 25.903939557474366,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 27,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 30,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 29,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 26.11344842593936,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 22.852557673019056,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 22.305303846397564,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 22.083113356965082,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 22.295952222959524,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 29,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 33,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 30,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 36.96708535802696,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 37.64652776798182,
+                        "correct": true
+                    }
+                ],
+                "chars_sent_session": 208,
+                "errors_detail_session": {
+                    "g": 1,
+                    "6": 1
+                },
+                "total_errors_chars_session": 2,
+                "sent_chars_detail_session": {
+                    "d": 6,
+                    "g": 1,
+                    "1": 13,
+                    "u": 2,
+                    "5": 27,
+                    "n": 48,
+                    "2": 7,
+                    "y": 3,
+                    "v": 2,
+                    "w": 4,
+                    "a": 9,
+                    "c": 2,
+                    "4": 6,
+                    "z": 3,
+                    "3": 4,
+                    "o": 4,
+                    "m": 6,
+                    "6": 7,
+                    "p": 8,
+                    "r": 3,
+                    "k": 6,
+                    "e": 4,
+                    "s": 4,
+                    "9": 3,
+                    "8": 4,
+                    "b": 2,
+                    "l": 3,
+                    "7": 5,
+                    "0": 1,
+                    "j": 4,
+                    "q": 2,
+                    "x": 2,
+                    "t": 3
+                },
+                "punteggio_grezzo": 484,
+                "punteggio_verificato": 361,
+                "prefissi_verificati": 19,
+                "contest_settings": {
+                    "qrn": true,
+                    "qrm": true,
+                    "qrm_massime": 2,
+                    "qsb": false,
+                    "flutter": true,
+                    "sbadati": true,
+                    "pileup": true,
+                    "pileup_massime": 12,
+                    "propagazione": 75,
+                    "stereo": 0,
                     "banda": 600,
                     "tasto_verticale": true,
                     "tasto_probabilita": 60,
