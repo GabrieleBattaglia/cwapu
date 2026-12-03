@@ -5440,3 +5440,54 @@ Carattere: errori = Wilson Interval
     '6': 1/7 [2.6% - 51.3%]
     'G': 1/1 [20.7% - 100.0%]
 Fine del rapporto.
+
+Esercizio di ricezione #567 eseguito il 2026/11/30 alle 15:25 minuti:
+In questa sessione #567, ti ho inviato 83 Parole e ne hai ricevuti 46: 55.4%
+	28 di questi sono stati ricevuti al primo ascolto: 60.9%
+	mentre 18 Parole al secondo tentativo: 39.1%.
+Durante la sessione, la tua velocità minima è stata 30.00, la massima di 44.00: pari ad una variazione di 14.00 WPM.
+	La velocità media di ricezione è di: 38.00 WPM.
+Carattere: errori = Intervallo di Confidenza Errore (Wilson)    'I': 18 errori su 70 invii. Tasso errore stimato: [16.9% - 37.0%]    'E': 9 errori su 51 invii. Tasso errore stimato: [9.6% - 30.3%]    'N': 9 errori su 41 invii. Tasso errore stimato: [12.0% - 36.7%]    'T': 8 errori su 40 invii. Tasso errore stimato: [10.5% - 34.8%]    'A': 5 errori su 65 invii. Tasso errore stimato: [3.3% - 16.8%]    'D': 4 errori su 17 invii. Tasso errore stimato: [9.6% - 47.3%]    'L': 4 errori su 20 invii. Tasso errore stimato: [8.1% - 41.6%]    'R': 4 errori su 39 invii. Tasso errore stimato: [4.1% - 23.6%]    'S': 4 errori su 43 invii. Tasso errore stimato: [3.7% - 21.6%]    'O': 3 errori su 53 invii. Tasso errore stimato: [1.9% - 15.4%]    'C': 2 errori su 28 invii. Tasso errore stimato: [2.0% - 22.6%]    'F': 2 errori su 4 invii. Tasso errore stimato: [15.0% - 85.0%]    'M': 2 errori su 13 invii. Tasso errore stimato: [4.3% - 42.2%]    'P': 2 errori su 29 invii. Tasso errore stimato: [1.9% - 22.0%]    'U': 2 errori su 16 invii. Tasso errore stimato: [3.5% - 36.0%]    'G': 1 errori su 8 invii. Tasso errore stimato: [2.2% - 47.1%]    'Z': 1 errori su 7 invii. Tasso errore stimato: [2.6% - 51.3%]
+
+Errori totali: 80 su 573 = 13.96%
+Caratteri mai sbagliati: B H K V W Y À Ò
+Elenco delle parole copiate male:
+	(7) TX: LENISCI, RX: LINNOSI, DIF: ENOSSCI;
+	(9) TX: DIGITATE, RX: DIGRATE, DIF: IT;
+	(11) TX: VIZIASTI, RX: VIZIATI, DIF: S;
+	(13) TX: INNEVARE, RX: INNOVARE, DIF: E;
+	(15) TX: PUTIPU, RX: PITUPI, DIF: ITTPU;
+	(17) TX: BEATORI, RX: BIATORI, DIF: E;
+	(18) TX: CASSATE, RX: CASSATI, DIF: E;
+	(19) TX: PREFICHE, RX: PERIFERICHE, DIF: EIFF;
+	(20) TX: YUKAWA, RX: YOKAWA, DIF: U;
+	(26) TX: OTTETTI, RX: OTITE, DIF: ITTI;
+	(29) TX: PECHINO, RX: PECCHINO, DIF: C;
+	(30) TX: SPEZIALI, RX: SPARIRE, DIF: ARIRZIALI;
+	(34) TX: RICOPRII, RX: RICOPRIE, DIF: I;
+	(38) TX: PARLOTTA, RX: PARZOTTO, DIF: LA;
+	(41) TX: MENADE, RX: MENATE, DIF: D;
+	(42) TX: MORFISMO, RX: MORFINO, DIF: SM;
+	(45) TX: ALDINO, RX: ALBINO, DIF: D;
+	(47) TX: RITENE, RX: RITIENE, DIF: I;
+	(49) TX: OPSONICO, RX: OPISTICO, DIF: ION;
+	(53) TX: STILLATE, RX: STELLATE, DIF: I;
+	(54) TX: ANODO, RX: ANOMO, DIF: D;
+	(56) TX: SPIANANO, RX: SPIANATO, DIF: N;
+	(58) TX: BLEU, RX: BREU, DIF: L;
+	(60) TX: AMOSCINI, RX: AMOSCITE, DIF: NI;
+	(61) TX: SUPPORRE, RX: SUPPORTI, DIF: RE;
+	(63) TX: ATTAPINA, RX: ATTAPPITA, DIF: PN;
+	(66) TX: VANDEANE, RX: VENDERETE, DIF: AANTE;
+	(67) TX: SOVCOS, RX: SOVOCOS, DIF: O;
+	(70) TX: PIGLIATI, RX: PIGLIATE, DIF: I;
+	(72) TX: TONNE, RX: TONTE, DIF: N;
+	(73) TX: CARNIERE, RX: CARTINE, DIF: TIIRE;
+	(74) TX: COPRIRMI, RX: COPRIRETE, DIF: MI;
+	(77) TX: TERNALI, RX: TERNANI, DIF: L;
+	(79) TX: SLANCERA, RX: SLACERA, DIF: N;
+	(80) TX: SCUSANDO, RX: SCUSATENO, DIF: TED;
+	(82) TX: FONONE, RX: FONOGE, DIF: N;
+	(83) TX: ANGIOMA, RX: ANIOMA, DIF: G;
+Nota: nessuna
+Fine del rapporto.
