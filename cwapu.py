@@ -1,6 +1,7 @@
 # CWAPUDEV - Utility per il CW, di Gabry, IZ4APU
 # Data concepimento 21/12/2022.
 # GitHub publishing on july 2nd, 2024.
+# Autori: Gabriele Battaglia (IZ4APU) & ClaudIA (Claude Opus 5.5, modalita' auto).
 
 import contextlib
 import copy
@@ -155,8 +156,8 @@ if RIORDINO[1]:
     print(_("Non spostati, perché nella sottocartella c'è già un file con lo stesso nome: {elenco}.").format(elenco=", ".join(RIORDINO[1])))
 
 # QC Costanti
-VERSION = "8.1.2"
-RELEASE_DATE = "2026-11-14"
+VERSION = "8.2.0"
+RELEASE_DATE = "2026-12-17"
 # Tetto unico della velocita' per tutta l'applicazione, uguale a quello che
 # CWzator V10 accetta. Prima ce n'erano quattro diversi, e il piu' basso, 85,
 # era quello che chi riceve veloce incontrava per primo.
@@ -191,6 +192,11 @@ MNMAIN = {
     "t": _("Esercizio di trasmissione simulata"),
     "w": _("Crea dizionario personalizzato"),
 }
+# Dalla 8.2.0 il menu principale e' in ordine d'uso (issue 24, GBUtils#76).
+# q, che esce, e m, che mostra l'elenco, non contano e non fanno
+# invecchiare le altre voci: senza punteggio stanno sotto i comandi usati
+# (Gabriele, 17 dicembre 2026).
+VOCI_SENZA_CONTEGGIO = ("m", "q")
 FINE_RECORD_DIARIO = _("Fine del rapporto.") + "\n"
 
 # Il diario non cresce all'infinito: oltre questo tetto le voci piu' vecchie
@@ -610,6 +616,9 @@ DEFAULT_DATA = {
     "historical_rx_data_chars": {"chars_since_last_report": 0, "sessions_log": [], "historical_reports": []},
     "historical_rx_data_qrz": {"chars_since_last_report": 0, "sessions_log": [], "historical_reports": []},
     "historical_rx_data_contest": {"chars_since_last_report": 0, "sessions_log": [], "historical_reports": []},
+    # I contatori dell'ordine d'uso dei menu, uno per menu: li aggiorna
+    # menu di GBUtils a ogni scelta, dalla 8.2.0.
+    "frequenze_menu": {"principale": {}},
 }
 # Le categorie dell'archivio storico, ciascuna con statistiche, registro e
 # rapporti suoi. Il contest ha la sua dalla 7.0.5, issue 15: fino ad allora
@@ -1366,6 +1375,18 @@ def separa_archivio_contest(dati):
     # tiene ancora, come nella ripulitura delle sessioni vuote.
     conta_qrz["sessions"] = max(conta_qrz["sessions"], len(dati["historical_rx_data_qrz"]["sessions_log"]))
     return len(sessioni_contest)
+
+
+def scegli_comando(frequenze):
+    """Il comando del menu principale, in ordine d'uso: menu aggiorna da
+    se' i contatori frequenze a ogni scelta. Le voci di
+    VOCI_SENZA_CONTEGGIO non contano: i contatori tornano come prima."""
+    prima = dict(frequenze)
+    k = menu(d=MNMAIN, show=False, keyslist=True, ordered=frequenze, ntf=_("Non è un comando!"))
+    if k in VOCI_SENZA_CONTEGGIO:
+        frequenze.clear()
+        frequenze.update(prima)
+    return k
 
 
 def load_settings():
@@ -4213,8 +4234,9 @@ def main():
     allinea_farnsworth()
     if getattr(sys, "frozen", False):
         controlla_aggiornamenti()
+    frequenze = app_data.setdefault("frequenze_menu", {}).setdefault("principale", {})
     while True:
-        k = menu(d=MNMAIN, show=False, keyslist=True, ntf=_("Non è un comando!"))
+        k = scegli_comando(frequenze)
         _clear_screen_ansi()
         if k == "c":
             Count()
@@ -4230,7 +4252,7 @@ def main():
             testo_appunti = StringCleaning(pyperclip.paste() or "").strip()
             suona(testo_appunti if testo_appunti else _("vuoti"))
         elif k == "m":
-            menu(d=MNMAIN, show_only=True)
+            menu(d=MNMAIN, show_only=True, ordered=frequenze)
         elif k == "w":
             CreateDictionary()
         elif k == "g":

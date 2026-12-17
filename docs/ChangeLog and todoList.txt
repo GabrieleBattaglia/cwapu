@@ -2,6 +2,8 @@ CWapu WHATSNEW AND TODO
 Cio' che resta da fare sta fra le issue aperte del repository, non qui.
 
 ChangeLog:
+	8.2.0 (2026-12-17)
+		+ Il menu principale e' in ordine d'uso, issue 24: nell'elenco di m e nelle lettere suggerite dal prompt i comandi usati piu' spesso vengono per primi, e a parita' l'ordine e' alfabetico. L'ordine segue le abitudini recenti, perche' a ogni scelta i conti degli altri comandi calano un poco, e resta nelle impostazioni. m e q non contano e stanno sotto i comandi usati. Serve GBUtils con menu alla 5.4.0. Scelte di Gabriele del 17 dicembre 2026.
 	8.1.2 (2026-11-14)
 		+ Quando il controllo degli aggiornamenti non riesce, per esempio senza rete o con il limite orario di GitHub, CWapu dice Controllo aggiornamenti non riuscito, si prosegue. Fino alla 8.1.1 diceva lo stesso che avevi l'ultima versione. Con GBUtils V284 il caso comprende anche una versione pubblicata che non si legge. Dalla revisione di GBUtils del 14 novembre 2026.
 	8.1.1 (2026-09-24), pubblicata su GitHub il 2026-09-24 con l'archivio allegato per l'auto updater.
