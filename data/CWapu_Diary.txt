@@ -5491,3 +5491,71 @@ Elenco delle parole copiate male:
 	(83) TX: ANGIOMA, RX: ANIOMA, DIF: G;
 Nota: nessuna
 Fine del rapporto.
+
+Esercizio di ricezione #568 eseguito il 2026/12/06 alle 19:02 minuti:
+In questa sessione #568, ti ho inviato 112 Parole e ne hai ricevuti 58: 51.8%
+	39 di questi sono stati ricevuti al primo ascolto: 67.2%
+	mentre 19 Parole al secondo tentativo: 32.8%.
+Durante la sessione, la tua velocità minima è stata 31.00, la massima di 44.00: pari ad una variazione di 13.00 WPM.
+	La velocità media di ricezione è di: 39.26 WPM.
+Carattere: errori = Intervallo di Confidenza Errore (Wilson)    'I': 22 errori su 95 invii. Tasso errore stimato: [15.8% - 32.6%]    'N': 17 errori su 50 invii. Tasso errore stimato: [22.4% - 47.8%]    'E': 16 errori su 78 invii. Tasso errore stimato: [13.0% - 30.8%]    'T': 13 errori su 61 invii. Tasso errore stimato: [12.9% - 33.1%]    'R': 12 errori su 52 invii. Tasso errore stimato: [13.7% - 36.1%]    'A': 11 errori su 98 invii. Tasso errore stimato: [6.4% - 19.0%]    'S': 7 errori su 59 invii. Tasso errore stimato: [5.9% - 22.5%]    'G': 5 errori su 22 invii. Tasso errore stimato: [10.1% - 43.4%]    'L': 5 errori su 38 invii. Tasso errore stimato: [5.8% - 27.3%]    'H': 4 errori su 5 invii. Tasso errore stimato: [37.6% - 96.4%]    'M': 2 errori su 18 invii. Tasso errore stimato: [3.1% - 32.8%]    'O': 2 errori su 61 invii. Tasso errore stimato: [0.9% - 11.2%]    'B': 1 errori su 10 invii. Tasso errore stimato: [1.8% - 40.4%]    'C': 1 errori su 39 invii. Tasso errore stimato: [0.5% - 13.2%]    'U': 1 errori su 20 invii. Tasso errore stimato: [0.9% - 23.6%]    'À': 1 errori su 1 invii. Tasso errore stimato: [20.7% - 100.0%]
+
+Errori totali: 120 su 785 = 15.29%
+Caratteri mai sbagliati: D F K P Q V Z Ì Ò
+Elenco delle parole copiate male:
+	(1) TX: FICULNEA, RX: FICURATI, DIF: LNETI;
+	(6) TX: CAUDINI, RX: CAUDINE, DIF: I;
+	(8) TX: TRATTATE, RX: TRATTATA, DIF: E;
+	(11) TX: LEVATASI, RX: LEVATESI, DIF: A;
+	(15) TX: IMMUTATE, RX: IMMUNITI, DIF: NIATE;
+	(16) TX: MUGGINI, RX: MUGGITI, DIF: N;
+	(17) TX: ZAMPETTA, RX: ZAMPETTE, DIF: A;
+	(18) TX: PREDIMMO, RX: PREDAMMO, DIF: I;
+	(24) TX: ROSTRATE, RX: ROSTANA, DIF: RTE;
+	(27) TX: RIFIFI, RX: RAFIFI, DIF: I;
+	(30) TX: CAPZIOSE, RX: CAPZIOSI, DIF: E;
+	(32) TX: BUSCHERE, RX: BUSCEMI, DIF: HRE;
+	(35) TX: GELSA, RX: GELIA, DIF: S;
+	(38) TX: GIUNGLA, RX: GIULIVE, DIF: NGA;
+	(39) TX: AVICOLI, RX: ARVICOLE, DIF: RI;
+	(42) TX: MENSE, RX: MENSI, DIF: E;
+	(44) TX: MASSIMI, RX: MASSINI, DIF: M;
+	(46) TX: OBLIARSI, RX: OBLIGATE, DIF: GRSI;
+	(48) TX: CONSCIO, RX: CORNICE, DIF: RSIO;
+	(50) TX: CAFONATA, RX: CAFONERIA, DIF: ERITA;
+	(51) TX: ANSERINI, RX: ANESTESIA, DIF: ETRNI;
+	(52) TX: LEGHERÀ, RX: , DIF: LEGHERÀ;
+	(57) TX: ROCKER, RX: LOCKER, DIF: R;
+	(58) TX: SINCLASI, RX: SINCRARE, DIF: LSI;
+	(59) TX: STUPORI, RX: STUPORE, DIF: I;
+	(61) TX: ESILIERÒ, RX: ESILERÒ, DIF: I;
+	(65) TX: ABBONIRA, RX: ABBONIRAI, DIF: I;
+	(66) TX: CURANTI, RX: CURATI, DIF: N;
+	(67) TX: VENATURA, RX: VENTARE, DIF: TTUA;
+	(69) TX: SEPALI, RX: SEPARA, DIF: LI;
+	(72) TX: VEGLIAI, RX: VEGLIATI, DIF: T;
+	(74) TX: TESSESTE, RX: TESSUTE, DIF: ES;
+	(76) TX: SINDONI, RX: SINDONE, DIF: I;
+	(77) TX: REOSTATO, RX: ARIOSTO, DIF: AEAT;
+	(81) TX: CESENE, RX: CESTE, DIF: TNE;
+	(82) TX: LEVINO, RX: LEVITO, DIF: N;
+	(85) TX: RADERA, RX: RADICE, DIF: ICRA;
+	(86) TX: GINNARE, RX: GENARE, DIF: IN;
+	(88) TX: GIRANTI, RX: GIRATI, DIF: N;
+	(89) TX: DOVESTE, RX: DOVETE, DIF: S;
+	(90) TX: SGHIGNA, RX: SGITATE, DIF: HGNTE;
+	(91) TX: BEFFIATE, RX: DIFFIATE, DIF: BE;
+	(92) TX: SECERNE, RX: SECRETE, DIF: RRN;
+	(97) TX: NETTUNI, RX: NETTURI, DIF: N;
+	(98) TX: BUSHEL, RX: BUSSEL, DIF: H;
+	(101) TX: CALMASSI, RX: CALMASSE, DIF: I;
+	(102) TX: TRIPTOTO, RX: TRIPOTO, DIF: T;
+	(103) TX: ISTANZA, RX: ISTAZA, DIF: N;
+	(104) TX: VISSANI, RX: VISSATI, DIF: N;
+	(105) TX: STAGLINO, RX: , DIF: STAGLINO;
+	(108) TX: VITINEE, RX: VITEE, DIF: IN;
+	(109) TX: MIELOSO, RX: MELOSO, DIF: I;
+	(111) TX: SCORTAVA, RX: SCORTAVI, DIF: A;
+	(112) TX: PROMANO, RX: PROTANO, DIF: M;
+Nota: nessuna
+Fine del rapporto.
