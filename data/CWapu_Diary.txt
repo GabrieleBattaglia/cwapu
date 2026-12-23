@@ -5559,3 +5559,79 @@ Elenco delle parole copiate male:
 	(112) TX: PROMANO, RX: PROTANO, DIF: M;
 Nota: nessuna
 Fine del rapporto.
+
+Esercizio di ricezione #569 eseguito il 2026/12/17 alle 22:33 minuti:
+In questa sessione #569, ti ho inviato 60 Parole e ne hai ricevuti 32: 53.3%
+	25 di questi sono stati ricevuti al primo ascolto: 78.1%
+	mentre 7 Parole al secondo tentativo: 21.9%.
+Durante la sessione, la tua velocità minima è stata 36.00, la massima di 43.00: pari ad una variazione di 7.00 WPM.
+	La velocità media di ricezione è di: 38.56 WPM.
+Carattere: errori = Intervallo di Confidenza Errore (Wilson)    'I': 10 errori su 45 invii. Tasso errore stimato: [12.5% - 36.3%]    'A': 9 errori su 52 invii. Tasso errore stimato: [9.4% - 29.7%]    'R': 8 errori su 36 invii. Tasso errore stimato: [11.7% - 38.1%]    'S': 5 errori su 27 invii. Tasso errore stimato: [8.2% - 36.7%]    'N': 4 errori su 24 invii. Tasso errore stimato: [6.7% - 35.9%]    'E': 3 errori su 36 invii. Tasso errore stimato: [2.9% - 21.8%]    'L': 3 errori su 17 invii. Tasso errore stimato: [6.2% - 41.0%]    'P': 3 errori su 20 invii. Tasso errore stimato: [5.2% - 36.0%]    'T': 3 errori su 29 invii. Tasso errore stimato: [3.6% - 26.4%]    'B': 1 errori su 11 invii. Tasso errore stimato: [1.6% - 37.7%]    'C': 1 errori su 18 invii. Tasso errore stimato: [1.0% - 25.8%]    'D': 1 errori su 8 invii. Tasso errore stimato: [2.2% - 47.1%]    'O': 1 errori su 41 invii. Tasso errore stimato: [0.4% - 12.6%]    'V': 1 errori su 8 invii. Tasso errore stimato: [2.2% - 47.1%]
+
+Errori totali: 53 su 421 = 12.59%
+Caratteri mai sbagliati: F G H K M Q U Y Z À Ò
+Elenco delle parole copiate male:
+	(8) TX: SUPERNO, RX: SUPERATO, DIF: N;
+	(9) TX: TIRATIRA, RX: RITIRATI, DIF: RIRA;
+	(10) TX: OSTINAVO, RX: OSTINAVI, DIF: O;
+	(11) TX: BEOLE, RX: BEONE, DIF: L;
+	(12) TX: BERKELEY, RX: BIRKIDEY, DIF: EEL;
+	(15) TX: STOPPATE, RX: STORPIATE, DIF: RP;
+	(16) TX: RIPUARI, RX: REPUTI, DIF: IAR;
+	(18) TX: PANCIUTI, RX: PANCIUTE, DIF: I;
+	(20) TX: CORBA, RX: CORDA, DIF: B;
+	(24) TX: GELATAIE, RX: GELATINE, DIF: AN;
+	(25) TX: PELTRI, RX: PELTAI, DIF: R;
+	(26) TX: ESBOSCO, RX: ESBORSO, DIF: RC;
+	(28) TX: BENAMATO, RX: BENDAMMO, DIF: DAT;
+	(31) TX: SPARISTE, RX: SPARITE, DIF: S;
+	(32) TX: GOVERNAI, RX: GOFREDINE, DIF: VRAI;
+	(34) TX: CEDI, RX: CEDE, DIF: I;
+	(38) TX: RAPEREMO, RX: RAPERMO, DIF: E;
+	(39) TX: PARMENSI, RX: PARMISE, DIF: ISNSI;
+	(40) TX: AVITO, RX: AVUTO, DIF: I;
+	(43) TX: CONTINUA, RX: CONTINUI, DIF: A;
+	(44) TX: BURLI, RX: BURBI, DIF: L;
+	(46) TX: PISPOLA, RX: PISCOLA, DIF: P;
+	(49) TX: FUSTAGNO, RX: FAUTUGUO, DIF: ASAN;
+	(50) TX: CONTRARI, RX: CONTARNE, DIF: RI;
+	(52) TX: LABARO, RX: LABBRO, DIF: A;
+	(54) TX: ACCUSAR, RX: ACCURAR, DIF: S;
+	(55) TX: POPLITE, RX: POLITE, DIF: P;
+	(59) TX: POSATOIO, RX: POSTARONO, DIF: TTI;
+Nota: nessuna
+Fine del rapporto.
+
+Esercizio di ricezione #570 eseguito il 2026/12/21 alle 17:58 minuti:
+In questa sessione #570, ti ho inviato 40 Parole e ne hai ricevuti 20: 50.0%
+	10 di questi sono stati ricevuti al primo ascolto: 50.0%
+	mentre 10 Parole al secondo tentativo: 50.0%.
+Durante la sessione, la tua velocità minima è stata 37.00, la massima di 45.00: pari ad una variazione di 8.00 WPM.
+	La velocità media di ricezione è di: 40.65 WPM.
+Carattere: errori = Intervallo di Confidenza Errore (Wilson)    'I': 7 errori su 31 invii. Tasso errore stimato: [11.4% - 39.8%]    'N': 7 errori su 15 invii. Tasso errore stimato: [24.8% - 69.9%]    'E': 5 errori su 32 invii. Tasso errore stimato: [6.9% - 31.8%]    'G': 5 errori su 11 invii. Tasso errore stimato: [21.3% - 72.0%]    'O': 5 errori su 27 invii. Tasso errore stimato: [8.2% - 36.7%]    'R': 5 errori su 16 invii. Tasso errore stimato: [14.2% - 55.6%]    'S': 5 errori su 15 invii. Tasso errore stimato: [15.2% - 58.3%]    'A': 4 errori su 34 invii. Tasso errore stimato: [4.7% - 26.6%]    'L': 4 errori su 20 invii. Tasso errore stimato: [8.1% - 41.6%]    'M': 4 errori su 14 invii. Tasso errore stimato: [11.7% - 54.6%]    'B': 3 errori su 3 invii. Tasso errore stimato: [43.8% - 100.0%]    'T': 2 errori su 10 invii. Tasso errore stimato: [5.7% - 51.0%]    'D': 1 errori su 5 invii. Tasso errore stimato: [3.6% - 62.4%]    'H': 1 errori su 2 invii. Tasso errore stimato: [9.5% - 90.5%]    'U': 1 errori su 8 invii. Tasso errore stimato: [2.2% - 47.1%]    'Ò': 1 errori su 1 invii. Tasso errore stimato: [20.7% - 100.0%]
+
+Errori totali: 60 su 279 = 21.51%
+Caratteri mai sbagliati: C F P V Z
+Elenco delle parole copiate male:
+	(2) TX: GIOGHI, RX: GIOGIS, DIF: HS;
+	(3) TX: NUMIDA, RX: NUMINU, DIF: DA;
+	(4) TX: GEIGER, RX: GEMER, DIF: IG;
+	(5) TX: IMPORGLI, RX: IMPORZIO, DIF: GLO;
+	(8) TX: SGAMANO, RX: SGAMATO, DIF: N;
+	(13) TX: TEMIBILI, RX: TIMBRATI, DIF: EBRATBILI;
+	(18) TX: LEGNACEI, RX: LEGARCI, DIF: NRE;
+	(19) TX: ENOLO, RX: EGONO, DIF: GOLO;
+	(20) TX: PEPERONE, RX: PEPERINO, DIF: INNE;
+	(22) TX: PROSOMI, RX: PROSONI, DIF: M;
+	(24) TX: NATATORI, RX: MANATORE, DIF: MAATI;
+	(25) TX: SOIREES, RX: SOIEH, DIF: RES;
+	(26) TX: SCUSASI, RX: SCUSASSI, DIF: S;
+	(28) TX: MALPIGLI, RX: MALIPGNI, DIF: IGNGLI;
+	(30) TX: BISECARE, RX: DISSECARE, DIF: BS;
+	(33) TX: GIACEAN, RX: GIACERA, DIF: RN;
+	(36) TX: DILUIMMO, RX: DILUITO, DIF: MM;
+	(38) TX: POLIMERO, RX: POLIOME, DIF: ORO;
+	(39) TX: SEMEL, RX: SIMEL, DIF: E;
+	(40) TX: ANNUSÒ, RX: ANDRÀ, DIF: NUSÒ;
+Nota: nessuna
+Fine del rapporto.
