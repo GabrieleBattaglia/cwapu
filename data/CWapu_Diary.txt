@@ -5635,3 +5635,43 @@ Elenco delle parole copiate male:
 	(40) TX: ANNUSÒ, RX: ANDRÀ, DIF: NUSÒ;
 Nota: nessuna
 Fine del rapporto.
+
+Esercizio di ricezione #571 eseguito il 2026/12/25 alle 22:47 minuti:
+In questa sessione #571, ti ho inviato 53 Parole e ne hai ricevuti 27: 50.9%
+	20 di questi sono stati ricevuti al primo ascolto: 74.1%
+	mentre 7 Parole al secondo tentativo: 25.9%.
+Durante la sessione, la tua velocità minima è stata 38.00, la massima di 46.00: pari ad una variazione di 8.00 WPM.
+	La velocità media di ricezione è di: 42.30 WPM.
+Carattere: errori = Intervallo di Confidenza Errore (Wilson)    'I': 18 errori su 45 invii. Tasso errore stimato: [27.0% - 54.5%]    'E': 6 errori su 40 invii. Tasso errore stimato: [7.1% - 29.1%]    'T': 6 errori su 30 invii. Tasso errore stimato: [9.5% - 37.3%]    'R': 5 errori su 33 invii. Tasso errore stimato: [6.7% - 30.9%]    'A': 4 errori su 49 invii. Tasso errore stimato: [3.2% - 19.2%]    'N': 4 errori su 17 invii. Tasso errore stimato: [9.6% - 47.3%]    'S': 4 errori su 18 invii. Tasso errore stimato: [9.0% - 45.2%]    'C': 3 errori su 19 invii. Tasso errore stimato: [5.5% - 37.6%]    'F': 3 errori su 9 invii. Tasso errore stimato: [12.1% - 64.6%]    'D': 2 errori su 10 invii. Tasso errore stimato: [5.7% - 51.0%]    'U': 2 errori su 8 invii. Tasso errore stimato: [7.1% - 59.1%]    'V': 2 errori su 11 invii. Tasso errore stimato: [5.1% - 47.7%]    'G': 1 errori su 9 invii. Tasso errore stimato: [2.0% - 43.5%]    'O': 1 errori su 29 invii. Tasso errore stimato: [0.6% - 17.2%]    'Z': 1 errori su 7 invii. Tasso errore stimato: [2.6% - 51.3%]
+
+Errori totali: 62 su 379 = 16.36%
+Caratteri mai sbagliati: B H L M P Q À Ì Ò
+Elenco delle parole copiate male:
+	(1) TX: ACERETA, RX: ACERTA, DIF: E;
+	(2) TX: SVERZATO, RX: SVEZZATO, DIF: R;
+	(11) TX: DETERGO, RX: DIETRO, DIF: IEG;
+	(13) TX: CARNERA, RX: CARTINA, DIF: TIER;
+	(15) TX: FORNIVI, RX: FORDINI, DIF: DIVI;
+	(16) TX: USITATA, RX: USTITA, DIF: TTA;
+	(18) TX: TEDIERAI, RX: TDIEREI, DIF: EA;
+	(19) TX: TRADISCO, RX: TRADICO, DIF: S;
+	(23) TX: MALTINTE, RX: MALENTE, DIF: TI;
+	(24) TX: DIFENDI, RX: DEFINTE, DIF: EFFNDI;
+	(26) TX: MANAGER, RX: MANGER, DIF: A;
+	(29) TX: GRADIREI, RX: GRANDE, DIF: NIRI;
+	(30) TX: VIVENZA, RX: VIVENDO, DIF: ZA;
+	(31) TX: ATELIERS, RX: ATELITE, DIF: TRS;
+	(32) TX: APPAIAVI, RX: APPAIAVO, DIF: I;
+	(33) TX: STUDENTI, RX: STUDENTE, DIF: I;
+	(35) TX: TRIPIDE, RX: TREPIEDE, DIF: IE;
+	(37) TX: PASTURE, RX: PAIATE, DIF: SUR;
+	(38) TX: RUSCELLI, RX: RUINELLI, DIF: SC;
+	(42) TX: SFAVORÌ, RX: SPAURÌ, DIF: FVO;
+	(44) TX: LECIZIO, RX: LICENZIO, DIF: ICCI;
+	(45) TX: QUINCI, RX: QUICK, DIF: NI;
+	(47) TX: SCORNATI, RX: SCORDATE, DIF: NI;
+	(49) TX: MILONITE, RX: MELONITE, DIF: I;
+	(51) TX: OBIETTI, RX: OBETE, DIF: ITI;
+	(53) TX: RIBUZZO, RX: RIBZZO, DIF: U;
+Nota: nessuna
+Fine del rapporto.

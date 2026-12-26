@@ -1,10 +1,10 @@
 {
     "app_info": {
-        "launch_count": 557
+        "launch_count": 558
     },
     "overall_settings": {
         "app_language": "it",
-        "speed": 40,
+        "speed": 41,
         "pitch": 600,
         "dashes": 30,
         "spaces": 50,
@@ -19,11 +19,11 @@
         "contest_call": "P55L"
     },
     "rxing_stats_words": {
-        "total_calls": 27300,
-        "sessions": 570,
-        "total_correct": 16636,
-        "total_wrong_items": 10662,
-        "total_time_seconds": 160176.337422
+        "total_calls": 27353,
+        "sessions": 571,
+        "total_correct": 16663,
+        "total_wrong_items": 10688,
+        "total_time_seconds": 160561.791716
     },
     "rxing_stats_chars": {
         "total_calls": 2233,
@@ -91,7 +91,7 @@
         "report_interval": 3000
     },
     "historical_rx_data_words": {
-        "chars_since_last_report": 1779,
+        "chars_since_last_report": 2158,
         "sessions_log": [
             {
                 "timestamp_iso": "2025-08-01T18:59:51.327786",
@@ -55548,6 +55548,274 @@
                     "z": 2,
                     "ò": 1
                 }
+            },
+            {
+                "timestamp_iso": "2026-12-25T22:40:09.964823",
+                "duration_seconds": 385.454294,
+                "rwpm_min": 38,
+                "rwpm_max": 46,
+                "rwpm_avg": 42.2962962962963,
+                "items_sent_session": 53,
+                "items_correct_session": 27,
+                "item_details": [
+                    {
+                        "rwpm": 40,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 39,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 38,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 39,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 40,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 41,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 42,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 43,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 44,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 45,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 46,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 45,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 46,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 45,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 46,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 45,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 44,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 45,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 44,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 43,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 44,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 45,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 46,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 45,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 44,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 45,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 44,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 45,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 46,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 45,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 44,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 43,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 42,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 41,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 42,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 41,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 42,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 41,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 40,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 41,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 42,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 43,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 42,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 43,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 42,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 41,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 42,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 41,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 42,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 41,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 42,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 41,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 42,
+                        "correct": false
+                    }
+                ],
+                "chars_sent_session": 379,
+                "errors_detail_session": {
+                    "e": 6,
+                    "r": 5,
+                    "i": 18,
+                    "g": 1,
+                    "t": 6,
+                    "d": 2,
+                    "v": 2,
+                    "a": 4,
+                    "s": 4,
+                    "f": 3,
+                    "n": 4,
+                    "z": 1,
+                    "u": 2,
+                    "c": 3,
+                    "o": 1
+                },
+                "total_errors_chars_session": 62,
+                "sent_chars_detail_session": {
+                    "a": 49,
+                    "c": 19,
+                    "e": 40,
+                    "r": 33,
+                    "t": 30,
+                    "s": 18,
+                    "v": 11,
+                    "z": 7,
+                    "o": 29,
+                    "l": 15,
+                    "b": 5,
+                    "g": 9,
+                    "i": 45,
+                    "f": 9,
+                    "d": 10,
+                    "m": 9,
+                    "n": 17,
+                    "u": 8,
+                    "p": 8,
+                    "ò": 1,
+                    "h": 4,
+                    "à": 1,
+                    "ì": 1,
+                    "q": 1
+                }
             }
         ],
         "historical_reports": [
@@ -77691,7 +77959,7 @@
     },
     "frequenze_menu": {
         "principale": {
-            "r": 1.97
+            "r": 2.911
         }
     }
 }
