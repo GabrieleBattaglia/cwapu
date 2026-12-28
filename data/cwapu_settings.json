@@ -1,10 +1,10 @@
 {
     "app_info": {
-        "launch_count": 558
+        "launch_count": 560
     },
     "overall_settings": {
         "app_language": "it",
-        "speed": 41,
+        "speed": 37,
         "pitch": 600,
         "dashes": 30,
         "spaces": 50,
@@ -19,11 +19,11 @@
         "contest_call": "P55L"
     },
     "rxing_stats_words": {
-        "total_calls": 27353,
-        "sessions": 571,
-        "total_correct": 16663,
-        "total_wrong_items": 10688,
-        "total_time_seconds": 160561.791716
+        "total_calls": 27469,
+        "sessions": 573,
+        "total_correct": 16719,
+        "total_wrong_items": 10748,
+        "total_time_seconds": 161366.623083
     },
     "rxing_stats_chars": {
         "total_calls": 2233,
@@ -91,7 +91,7 @@
         "report_interval": 3000
     },
     "historical_rx_data_words": {
-        "chars_since_last_report": 2158,
+        "chars_since_last_report": 2967,
         "sessions_log": [
             {
                 "timestamp_iso": "2025-08-01T18:59:51.327786",
@@ -55816,6 +55816,584 @@
                     "ì": 1,
                     "q": 1
                 }
+            },
+            {
+                "timestamp_iso": "2026-12-27T22:48:38.235041",
+                "duration_seconds": 498.552105,
+                "rwpm_min": 35,
+                "rwpm_max": 41,
+                "rwpm_avg": 37.34285714285714,
+                "items_sent_session": 73,
+                "items_correct_session": 35,
+                "item_details": [
+                    {
+                        "rwpm": 41,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 40,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 39,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 38,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 37,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 36,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 37,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 36,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 37,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 36,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 35,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 36,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 35,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 36,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 37,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 36,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 37,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 36,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 37,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 36,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 37,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 38,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 39,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 38,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 37,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 36,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 37,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 38,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 39,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 40,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 39,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 38,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 37,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 38,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 37,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 38,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 39,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 38,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 37,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 38,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 37,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 38,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 39,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 38,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 39,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 38,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 39,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 38,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 39,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 38,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 37,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 36,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 37,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 36,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 37,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 38,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 39,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 38,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 39,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 40,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 41,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 40,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 39,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 40,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 39,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 38,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 39,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 40,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 39,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 40,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 39,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 40,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 39,
+                        "correct": false
+                    }
+                ],
+                "chars_sent_session": 513,
+                "errors_detail_session": {
+                    "e": 14,
+                    "c": 2,
+                    "r": 4,
+                    "i": 18,
+                    "f": 1,
+                    "n": 9,
+                    "a": 4,
+                    "h": 1,
+                    "t": 5,
+                    "s": 2,
+                    "u": 2,
+                    "d": 4,
+                    "l": 2,
+                    "m": 1,
+                    "g": 2,
+                    "o": 1,
+                    "b": 1,
+                    "v": 1
+                },
+                "total_errors_chars_session": 74,
+                "sent_chars_detail_session": {
+                    "e": 55,
+                    "l": 25,
+                    "n": 36,
+                    "c": 16,
+                    "a": 60,
+                    "r": 42,
+                    "s": 23,
+                    "b": 9,
+                    "u": 12,
+                    "f": 8,
+                    "o": 37,
+                    "d": 19,
+                    "i": 70,
+                    "t": 44,
+                    "m": 15,
+                    "z": 4,
+                    "v": 14,
+                    "g": 9,
+                    "h": 3,
+                    "p": 11,
+                    "à": 1
+                }
+            },
+            {
+                "timestamp_iso": "2026-12-29T00:15:04.813164",
+                "duration_seconds": 306.279262,
+                "rwpm_min": 34,
+                "rwpm_max": 45,
+                "rwpm_avg": 38.904761904761905,
+                "items_sent_session": 43,
+                "items_correct_session": 21,
+                "item_details": [
+                    {
+                        "rwpm": 38,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 37,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 36,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 35,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 36,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 35,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 36,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 37,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 36,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 35,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 34,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 35,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 36,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 37,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 38,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 37,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 36,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 37,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 38,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 39,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 40,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 41,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 40,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 39,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 40,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 41,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 42,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 43,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 44,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 45,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 44,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 45,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 44,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 43,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 44,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 43,
+                        "correct": true
+                    },
+                    {
+                        "rwpm": 44,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 43,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 42,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 41,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 40,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 39,
+                        "correct": false
+                    },
+                    {
+                        "rwpm": 38,
+                        "correct": false
+                    }
+                ],
+                "chars_sent_session": 296,
+                "errors_detail_session": {
+                    "i": 10,
+                    "d": 2,
+                    "u": 3,
+                    "e": 7,
+                    "q": 1,
+                    "b": 3,
+                    "r": 6,
+                    "c": 1,
+                    "h": 1,
+                    "l": 2,
+                    "n": 3,
+                    "v": 1,
+                    "a": 3,
+                    "z": 1,
+                    "t": 4,
+                    "m": 2,
+                    "o": 1,
+                    "f": 1
+                },
+                "total_errors_chars_session": 52,
+                "sent_chars_detail_session": {
+                    "p": 9,
+                    "o": 18,
+                    "t": 15,
+                    "r": 20,
+                    "i": 36,
+                    "d": 7,
+                    "a": 41,
+                    "b": 9,
+                    "g": 6,
+                    "u": 10,
+                    "s": 24,
+                    "e": 26,
+                    "q": 1,
+                    "m": 12,
+                    "z": 4,
+                    "c": 13,
+                    "n": 15,
+                    "à": 1,
+                    "h": 5,
+                    "l": 16,
+                    "v": 4,
+                    "ò": 1,
+                    "f": 3
+                }
             }
         ],
         "historical_reports": [
@@ -77959,7 +78537,7 @@
     },
     "frequenze_menu": {
         "principale": {
-            "r": 2.911
+            "r": 4.709
         }
     }
 }
