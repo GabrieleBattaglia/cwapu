@@ -27,7 +27,7 @@ SCELTA = {
 }
 
 
-def esercizio(monkeypatch, tmp_path, capsys, farnsworth, risposte_giuste=10, velocita_risposta=None, spazi=50):
+def esercizio(monkeypatch, tmp_path, capsys, farnsworth, risposte_giuste=10, velocita_risposta=None, spazi=50, velocita_variabile=False, rwpm_motore=None, risposte=None):
     """Fa un esercizio di lettere con dieci item e restituisce (uscita, app_data, domande)."""
     app = copy.deepcopy(cwapu.DEFAULT_DATA)
     monkeypatch.setattr(cwapu, "app_data", app, raising=False)
@@ -47,6 +47,7 @@ def esercizio(monkeypatch, tmp_path, capsys, farnsworth, risposte_giuste=10, vel
     }.items():
         monkeypatch.setattr(cwapu, nome, valore, raising=False)
     stato = {"date": 0}
+    coda_risposte = list(risposte) if risposte is not None else None
     domande = []
 
     def dgt(prompt="", kind="s", default=None, **altri):
@@ -55,17 +56,28 @@ def esercizio(monkeypatch, tmp_path, capsys, farnsworth, risposte_giuste=10, vel
             return velocita_risposta if velocita_risposta is not None else default
         if "Nota su questo esercizio" in prompt:
             return "nota di prova"
+        if coda_risposte is not None:
+            if coda_risposte:
+                return coda_risposte.pop(0)
+            return "."
         if stato["date"] >= risposte_giuste:
             return "."
         stato["date"] += 1
         return "abcde"
 
+    def suona_finta(msg, *a, **k):
+        if rwpm_motore is not None:
+            return None, float(rwpm_motore)
+        if cwapu.overall_farnsworth:
+            return None, float(cwapu.overall_farnsworth)
+        return None, float(cwapu.overall_speed)
+
     monkeypatch.setattr(cwapu, "seleziona_modalita_rx", lambda: SCELTA)
     monkeypatch.setattr(cwapu, "genera_singolo_item_esercizio_misto", lambda *a, **k: "abcde")
-    monkeypatch.setattr(cwapu, "suona", lambda msg, *a, **k: (None, float(cwapu.overall_speed)))
+    monkeypatch.setattr(cwapu, "suona", suona_finta)
     monkeypatch.setattr(cwapu, "dgt", dgt)
     monkeypatch.setattr(cwapu, "key", lambda *a, **k: None)
-    monkeypatch.setattr(cwapu, "enter_escape", lambda *a, **k: False)
+    monkeypatch.setattr(cwapu, "enter_escape", lambda *a, **k: velocita_variabile)
     monkeypatch.setattr(cwapu, "_clear_screen_ansi", lambda: None)
     monkeypatch.setattr(cwapu, "generate_historical_rx_report", lambda *a, **k: None)
     cwapu.Rxing()
@@ -150,6 +162,41 @@ class TestConFarnsworth:
         _, _, domande = esercizio(monkeypatch, tmp_path, capsys, farnsworth=0)
         velocita = [d for d in domande if d["kind"] == "i" and "WPM" in d["prompt"]]
         assert velocita[0]["imin"] == cwapu.WPM_MIN
+
+    def test_il_rapporto_riporta_la_velocita_dei_caratteri_non_il_farnsworth(self, monkeypatch, tmp_path, capsys):
+        """Issue 23: con Farnsworth attivo, prompt e rapporto devono riportare la velocita' dei caratteri."""
+        uscita, _, domande = esercizio(monkeypatch, tmp_path, capsys, farnsworth=8)
+        prompt_item = [d["prompt"] for d in domande if d["kind"] == "s" and "WPM" in d["prompt"]]
+        assert prompt_item
+        assert all("WPM20.00/20.00" in p for p in prompt_item)
+        assert "velocità minima è stata 20.00, la massima di 20.00" in uscita
+        assert "velocità media di ricezione è di: 20.00 WPM" in uscita
+        assert "8.00" not in uscita
+
+    def test_con_velocita_variabile_il_rapporto_segue_i_caratteri(self, monkeypatch, tmp_path, capsys):
+        """Issue 23: a velocita' variabile con Farnsworth attivo i caratteri salgono da 20 a 29 WPM."""
+        uscita, _, domande = esercizio(monkeypatch, tmp_path, capsys, farnsworth=8, velocita_variabile=True)
+        prompt_item = [d["prompt"] for d in domande if d["kind"] == "s" and "WPM" in d["prompt"]]
+        assert "WPM20.00/" in prompt_item[0]
+        assert "WPM21.00/" in prompt_item[1]
+        assert "WPM29.00/" in prompt_item[9]
+        assert "velocità minima è stata 20.00, la massima di 29.00: pari ad una variazione di 9.00 WPM" in uscita
+        assert "velocità media di ricezione è di: 24.50 WPM" in uscita
+
+    def test_anche_dopo_ripetizione_riporta_la_velocita_dei_caratteri(self, monkeypatch, tmp_path, capsys):
+        """Issue 23: chiedere la ripetizione di un item non deve far tornare il Farnsworth nel prompt o nel rapporto."""
+        risposte = ["", "abcde"] + ["abcde"] * 9 + ["."]
+        uscita, _, domande = esercizio(monkeypatch, tmp_path, capsys, farnsworth=8, risposte=risposte)
+        prompt_ripetizione = [d["prompt"] for d in domande if "% " in d["prompt"]]
+        assert len(prompt_ripetizione) == 1
+        assert "WPM20.00/20.00" in prompt_ripetizione[0]
+        assert "velocità media di ricezione è di: 20.00 WPM" in uscita
+
+    def test_senza_farnsworth_il_rapporto_usa_la_velocita_del_motore(self, monkeypatch, tmp_path, capsys):
+        """Senza Farnsworth resta la velocita' effettiva misurata dal motore (es. con pesi personalizzati)."""
+        uscita, _, _ = esercizio(monkeypatch, tmp_path, capsys, farnsworth=0, rwpm_motore=17.5)
+        assert "velocità minima è stata 17.50, la massima di 17.50" in uscita
+        assert "velocità media di ricezione è di: 17.50 WPM" in uscita
 
 
 class TestReportDisabilitati:
