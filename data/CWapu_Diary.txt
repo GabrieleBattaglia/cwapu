@@ -5763,3 +5763,64 @@ Elenco delle parole copiate male:
 	(43) TX: INLIBRA, RX: INFILA, DIF: FIIBR;
 Nota: nessuna
 Fine del rapporto.
+
+Esercizio di ricezione #574 eseguito il 2026/12/29 alle 15:19 minuti:
+In questa sessione #574, ti ho inviato 98 Parole e ne hai ricevuti 51: 52.0%
+	33 di questi sono stati ricevuti al primo ascolto: 64.7%
+	mentre 18 Parole al secondo tentativo: 35.3%.
+Durante la sessione, la tua velocità minima è stata 37.00, la massima di 46.00: pari ad una variazione di 9.00 WPM.
+	La velocità media di ricezione è di: 40.57 WPM.
+Carattere: errori = Intervallo di Confidenza Errore (Wilson)    'E': 19 errori su 64 invii. Tasso errore stimato: [19.9% - 41.8%]    'I': 15 errori su 87 invii. Tasso errore stimato: [10.7% - 26.5%]    'R': 10 errori su 51 invii. Tasso errore stimato: [11.0% - 32.5%]    'A': 8 errori su 91 invii. Tasso errore stimato: [4.5% - 16.4%]    'N': 8 errori su 40 invii. Tasso errore stimato: [10.5% - 34.8%]    'S': 8 errori su 52 invii. Tasso errore stimato: [8.0% - 27.5%]    'T': 7 errori su 46 invii. Tasso errore stimato: [7.6% - 28.2%]    'D': 4 errori su 16 invii. Tasso errore stimato: [10.2% - 49.5%]    'G': 4 errori su 14 invii. Tasso errore stimato: [11.7% - 54.6%]    'L': 3 errori su 25 invii. Tasso errore stimato: [4.2% - 30.0%]    'M': 3 errori su 25 invii. Tasso errore stimato: [4.2% - 30.0%]    'U': 1 errori su 19 invii. Tasso errore stimato: [0.9% - 24.6%]    'Z': 1 errori su 3 invii. Tasso errore stimato: [6.1% - 79.2%]
+
+Errori totali: 91 su 694 = 13.11%
+Caratteri mai sbagliati: B C F H O P Q V Ì Ò
+Elenco delle parole copiate male:
+	(3) TX: LIMANDO, RX: LIMANZO, DIF: D;
+	(9) TX: TUBERIE, RX: TUBERSI, DIF: SE;
+	(14) TX: ACCORANO, RX: ACCORRANO, DIF: R;
+	(15) TX: DATANDO, RX: DATANO, DIF: D;
+	(16) TX: CURBASCI, RX: CURBACEI, DIF: SE;
+	(17) TX: NUMINOSI, RX: NUMETOSI, DIF: IN;
+	(20) TX: TRIFORA, RX: TRIFOLA, DIF: R;
+	(21) TX: VERSERAI, RX: VERSIRA, DIF: EI;
+	(22) TX: RIDURLA, RX: RIBULLA, DIF: DR;
+	(23) TX: VIVAISMO, RX: VIVAIO, DIF: SM;
+	(24) TX: DIVISERO, RX: DIVISIO, DIF: ER;
+	(25) TX: STIGMATE, RX: UTINAIA, DIF: SGMTE;
+	(26) TX: ESEGUE, RX: EIBREI, DIF: SGUE;
+	(29) TX: SOBBALZA, RX: SOBBAUSA, DIF: LZ;
+	(31) TX: SBAGLINO, RX: SBAGLIO, DIF: N;
+	(35) TX: RICINGA, RX: RICINA, DIF: G;
+	(38) TX: AUREO, RX: AULIO, DIF: RE;
+	(39) TX: GEMINATI, RX: GEMETTE, DIF: INAI;
+	(41) TX: CURATIVI, RX: CURATEVI, DIF: I;
+	(42) TX: SESTILE, RX: STESI, DIF: TTLE;
+	(46) TX: RIFASCIO, RX: RIFACIO, DIF: S;
+	(47) TX: LICURGO, RX: LUCURPO, DIF: IG;
+	(48) TX: IPOSCENI, RX: IPOSCINI, DIF: E;
+	(49) TX: COSPERSE, RX: COSPERSI, DIF: E;
+	(52) TX: OTTURERÒ, RX: OTTURINÒ, DIF: ER;
+	(54) TX: TERAMANO, RX: TRAMATO, DIF: EN;
+	(56) TX: INFERTA, RX: INFERITA, DIF: I;
+	(62) TX: SALASSAI, RX: SALASSI, DIF: A;
+	(63) TX: PLANARIE, RX: PLANCEE, DIF: ARIE;
+	(64) TX: MANGONA, RX: MAGONA, DIF: N;
+	(65) TX: VIEN, RX: VINE, DIF: NN;
+	(66) TX: VISSUTI, RX: VISSUTE, DIF: I;
+	(69) TX: OLEOSA, RX: OLEOSE, DIF: A;
+	(71) TX: SEDIAMO, RX: SEBIAMO, DIF: D;
+	(72) TX: CERVIERI, RX: CERVIERA, DIF: I;
+	(78) TX: CLORATI, RX: CLORAI, DIF: T;
+	(81) TX: SNELLI, RX: SELLE, DIF: NI;
+	(82) TX: RESTASTE, RX: RASATE, DIF: ESTA;
+	(83) TX: REDITURA, RX: RIDURRA, DIF: EITR;
+	(85) TX: BIATLETA, RX: BIALTA, DIF: TE;
+	(86) TX: ANIONI, RX: ANIONE, DIF: I;
+	(87) TX: STORSI, RX: STORIE, DIF: SE;
+	(93) TX: ALLEARTI, RX: ALLEATI, DIF: R;
+	(94) TX: BIGAMIE, RX: BIGATEE, DIF: MIE;
+	(95) TX: SFREGIO, RX: SFIGAO, DIF: REI;
+	(96) TX: PRIORALE, RX: PRIORE, DIF: AL;
+	(98) TX: FONDERIA, RX: FONDERAI, DIF: AA;
+Nota: nessuna
+Fine del rapporto.
