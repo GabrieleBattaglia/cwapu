@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <title>CWapu - Rapporto storico, caratteri/misto</title>
+    <style>
+        body { background-color: #1f1f1f; color: #f0f0f0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; padding: 20px; line-height: 1.5; }
+        main { max-width: 1100px; margin: auto; background-color: #2b2f36; padding: 20px 30px; border-radius: 8px; }
+        h1, h2 { color: #56B4E9; }
+        h1 { font-size: 1.9em; margin-bottom: 0.3em; }
+        h2 { border-bottom: 2px solid #56B4E9; padding-bottom: 4px; margin-top: 1.8em; }
+        table { border-collapse: collapse; width: 100%; margin: 12px 0 20px; }
+        caption { text-align: left; color: #b8b8b8; padding-bottom: 6px; }
+        th, td { border: 1px solid #4b5260; padding: 8px 10px; text-align: left; }
+        thead th { background-color: #3a3f4b; }
+        tbody th { font-weight: bold; }
+        .tenue { color: #b8b8b8; }
+    </style>
+</head>
+<body>
+<main>
+<h1>CWapu - Rapporto storico, caratteri/misto</h1>
+<p>19 esercizi, dal 08/04/2026 al 01/01/2027. G=365, X=3000.</p>
+<p class="tenue">Generato il 01/01/2027 20:32.</p>
+<p>Confronto con i 23 esercizi del blocco precedente.</p>
+<h2>Velocità, in parole al minuto</h2>
+<table>
+<thead><tr><th scope="col">Velocità</th><th scope="col">Adesso</th><th scope="col">Prima</th><th scope="col">Variazione</th></tr></thead>
+<tbody>
+<tr><th scope="row">Minima</th><td>14,0</td><td>25,0</td><td style="color: #E69F00;">-11,0 (-44,0%), peggiora</td></tr>
+<tr><th scope="row">Media</th><td>44,5</td><td>44,2</td><td style="color: #56B4E9;">+0,3 (+0,7%), migliora</td></tr>
+<tr><th scope="row">Massima</th><td>63,0</td><td>64,0</td><td style="color: #E69F00;">-1,0 (-1,6%), peggiora</td></tr>
+</tbody>
+</table>
+<h2>Errori in generale</h2>
+<p>Tasso d&#x27;errore: 16,5%, cioè 530 caratteri sbagliati su 3217 ricevuti.</p>
+<p style="color: #E69F00;">Prima: 16,2%, con 3368 caratteri ricevuti. Variazione: +0,3 punti, peggiora.</p>
+<p>I livelli dei caratteri: sotto il 5%: solido; dal 5 al 15%: da tenere d&#x27;occhio; dal 15 al 30%: debole; oltre il 30%: molto debole.</p>
+<h2>Punti deboli: i caratteri che sbagli di più, di sicuro</h2>
+<table>
+<caption>I 10 caratteri con il limite basso dell&#x27;intervallo di Wilson più alto, cioè quelli che di sicuro sbagli di più, fra quelli mandati almeno 10 volte.</caption>
+<thead><tr><th scope="col">Carattere</th><th scope="col">Errori su inviati</th><th scope="col">Tasso</th><th scope="col">Intervallo di Wilson</th><th scope="col">Livello</th></tr></thead>
+<tbody>
+<tr><th scope="row">B</th><td>39 su 79</td><td>49,4%</td><td>da 38,6 a 60,2%</td><td style="color: #D55E00;">molto debole</td></tr>
+<tr><th scope="row">7</th><td>48 su 143</td><td>33,6%</td><td>da 26,3 a 41,6%</td><td style="color: #D55E00;">molto debole</td></tr>
+<tr><th scope="row">8</th><td>41 su 127</td><td>32,3%</td><td>da 24,8 a 40,8%</td><td style="color: #D55E00;">molto debole</td></tr>
+<tr><th scope="row">H</th><td>24 su 75</td><td>32,0%</td><td>da 22,5 a 43,2%</td><td style="color: #D55E00;">molto debole</td></tr>
+<tr><th scope="row">S</th><td>21 su 73</td><td>28,8%</td><td>da 19,7 a 40,0%</td><td style="color: #E69F00;">debole</td></tr>
+<tr><th scope="row">P</th><td>19 su 80</td><td>23,8%</td><td>da 15,8 a 34,1%</td><td style="color: #E69F00;">debole</td></tr>
+<tr><th scope="row">1</th><td>25 su 115</td><td>21,7%</td><td>da 15,2 a 30,1%</td><td style="color: #E69F00;">debole</td></tr>
+<tr><th scope="row">V</th><td>16 su 71</td><td>22,5%</td><td>da 14,4 a 33,5%</td><td style="color: #E69F00;">debole</td></tr>
+<tr><th scope="row">9</th><td>25 su 134</td><td>18,7%</td><td>da 13,0 a 26,1%</td><td style="color: #E69F00;">debole</td></tr>
+<tr><th scope="row">J</th><td>16 su 79</td><td>20,3%</td><td>da 12,9 a 30,4%</td><td style="color: #E69F00;">debole</td></tr>
+</tbody>
+</table>
+<h2>Punti di forza: i caratteri che sbagli di meno, di sicuro</h2>
+<table>
+<caption>I 10 caratteri con il limite alto dell&#x27;intervallo di Wilson più basso, cioè quelli che di sicuro sbagli poco, fra quelli mandati almeno 20 volte e fuori dai primi punti deboli.</caption>
+<thead><tr><th scope="col">Carattere</th><th scope="col">Errori su inviati</th><th scope="col">Tasso</th><th scope="col">Intervallo di Wilson</th><th scope="col">Livello</th></tr></thead>
+<tbody>
+<tr><th scope="row">A</th><td>3 su 83</td><td>3,6%</td><td>da 1,2 a 10,1%</td><td style="color: #56B4E9;">solido</td></tr>
+<tr><th scope="row">T</th><td>3 su 74</td><td>4,1%</td><td>da 1,4 a 11,3%</td><td style="color: #56B4E9;">solido</td></tr>
+<tr><th scope="row">M</th><td>5 su 90</td><td>5,6%</td><td>da 2,4 a 12,4%</td><td style="color: #F0E442;">da tenere d&#x27;occhio</td></tr>
+<tr><th scope="row">E</th><td>4 su 69</td><td>5,8%</td><td>da 2,3 a 14,0%</td><td style="color: #F0E442;">da tenere d&#x27;occhio</td></tr>
+<tr><th scope="row">3</th><td>10 su 118</td><td>8,5%</td><td>da 4,7 a 14,9%</td><td style="color: #F0E442;">da tenere d&#x27;occhio</td></tr>
+<tr><th scope="row">N</th><td>6 su 82</td><td>7,3%</td><td>da 3,4 a 15,1%</td><td style="color: #F0E442;">da tenere d&#x27;occhio</td></tr>
+<tr><th scope="row">6</th><td>11 su 123</td><td>8,9%</td><td>da 5,1 a 15,3%</td><td style="color: #F0E442;">da tenere d&#x27;occhio</td></tr>
+<tr><th scope="row">C</th><td>5 su 71</td><td>7,0%</td><td>da 3,0 a 15,4%</td><td style="color: #F0E442;">da tenere d&#x27;occhio</td></tr>
+<tr><th scope="row">4</th><td>10 su 110</td><td>9,1%</td><td>da 5,0 a 15,9%</td><td style="color: #F0E442;">da tenere d&#x27;occhio</td></tr>
+<tr><th scope="row">G</th><td>8 su 89</td><td>9,0%</td><td>da 4,6 a 16,7%</td><td style="color: #F0E442;">da tenere d&#x27;occhio</td></tr>
+</tbody>
+</table>
+<h2>Com&#x27;è cambiato rispetto al blocco precedente</h2>
+<table>
+<caption>Il tasso d&#x27;errore dei punti deboli, adesso e nel blocco precedente, e la differenza in punti.</caption>
+<thead><tr><th scope="col">Carattere</th><th scope="col">Adesso</th><th scope="col">Prima</th><th scope="col">Variazione</th></tr></thead>
+<tbody>
+<tr><th scope="row">B</th><td>49,4%, 39 su 79</td><td>44,3%, 43 su 97</td><td style="color: #E69F00;">+5,0 punti, peggiora</td></tr>
+<tr><th scope="row">7</th><td>33,6%, 48 su 143</td><td>33,3%, 28 su 84</td><td style="color: #BBBBBB;">+0,2 punti, stabile</td></tr>
+<tr><th scope="row">8</th><td>32,3%, 41 su 127</td><td>37,5%, 33 su 88</td><td style="color: #56B4E9;">-5,2 punti, migliora</td></tr>
+<tr><th scope="row">H</th><td>32,0%, 24 su 75</td><td>36,4%, 39 su 107</td><td style="color: #56B4E9;">-4,4 punti, migliora</td></tr>
+<tr><th scope="row">S</th><td>28,8%, 21 su 73</td><td>33,0%, 34 su 103</td><td style="color: #56B4E9;">-4,2 punti, migliora</td></tr>
+<tr><th scope="row">P</th><td>23,8%, 19 su 80</td><td>21,3%, 16 su 75</td><td style="color: #E69F00;">+2,4 punti, peggiora</td></tr>
+<tr><th scope="row">1</th><td>21,7%, 25 su 115</td><td>17,0%, 16 su 94</td><td style="color: #E69F00;">+4,7 punti, peggiora</td></tr>
+<tr><th scope="row">V</th><td>22,5%, 16 su 71</td><td>25,0%, 23 su 92</td><td style="color: #56B4E9;">-2,5 punti, migliora</td></tr>
+<tr><th scope="row">9</th><td>18,7%, 25 su 134</td><td>13,3%, 11 su 83</td><td style="color: #E69F00;">+5,4 punti, peggiora</td></tr>
+<tr><th scope="row">J</th><td>20,3%, 16 su 79</td><td>11,3%, 11 su 97</td><td style="color: #E69F00;">+8,9 punti, peggiora</td></tr>
+</tbody>
+</table>
+<h2>Tutti i caratteri sbagliati</h2>
+<table>
+<caption>Dal più debole al più solido, in ordine dal limite basso dell&#x27;intervallo di Wilson.</caption>
+<thead><tr><th scope="col">Carattere</th><th scope="col">Errori su inviati</th><th scope="col">Tasso</th><th scope="col">Intervallo di Wilson</th><th scope="col">Livello</th></tr></thead>
+<tbody>
+<tr><th scope="row">B</th><td>39 su 79</td><td>49,4%</td><td>da 38,6 a 60,2%</td><td style="color: #D55E00;">molto debole</td></tr>
+<tr><th scope="row">7</th><td>48 su 143</td><td>33,6%</td><td>da 26,3 a 41,6%</td><td style="color: #D55E00;">molto debole</td></tr>
+<tr><th scope="row">8</th><td>41 su 127</td><td>32,3%</td><td>da 24,8 a 40,8%</td><td style="color: #D55E00;">molto debole</td></tr>
+<tr><th scope="row">H</th><td>24 su 75</td><td>32,0%</td><td>da 22,5 a 43,2%</td><td style="color: #D55E00;">molto debole</td></tr>
+<tr><th scope="row">S</th><td>21 su 73</td><td>28,8%</td><td>da 19,7 a 40,0%</td><td style="color: #E69F00;">debole</td></tr>
+<tr><th scope="row">P</th><td>19 su 80</td><td>23,8%</td><td>da 15,8 a 34,1%</td><td style="color: #E69F00;">debole</td></tr>
+<tr><th scope="row">1</th><td>25 su 115</td><td>21,7%</td><td>da 15,2 a 30,1%</td><td style="color: #E69F00;">debole</td></tr>
+<tr><th scope="row">V</th><td>16 su 71</td><td>22,5%</td><td>da 14,4 a 33,5%</td><td style="color: #E69F00;">debole</td></tr>
+<tr><th scope="row">9</th><td>25 su 134</td><td>18,7%</td><td>da 13,0 a 26,1%</td><td style="color: #E69F00;">debole</td></tr>
+<tr><th scope="row">J</th><td>16 su 79</td><td>20,3%</td><td>da 12,9 a 30,4%</td><td style="color: #E69F00;">debole</td></tr>
+<tr><th scope="row">Z</th><td>17 su 90</td><td>18,9%</td><td>da 12,1 a 28,2%</td><td style="color: #E69F00;">debole</td></tr>
+<tr><th scope="row">L</th><td>14 su 73</td><td>19,2%</td><td>da 11,8 a 29,7%</td><td style="color: #E69F00;">debole</td></tr>
+<tr><th scope="row">F</th><td>14 su 79</td><td>17,7%</td><td>da 10,9 a 27,6%</td><td style="color: #E69F00;">debole</td></tr>
+<tr><th scope="row">D</th><td>15 su 88</td><td>17,0%</td><td>da 10,6 a 26,2%</td><td style="color: #E69F00;">debole</td></tr>
+<tr><th scope="row">I</th><td>12 su 69</td><td>17,4%</td><td>da 10,2 a 28,0%</td><td style="color: #E69F00;">debole</td></tr>
+<tr><th scope="row">2</th><td>18 su 118</td><td>15,3%</td><td>da 9,9 a 22,8%</td><td style="color: #E69F00;">debole</td></tr>
+<tr><th scope="row">U</th><td>13 su 81</td><td>16,0%</td><td>da 9,6 a 25,5%</td><td style="color: #E69F00;">debole</td></tr>
+<tr><th scope="row">Q</th><td>12 su 81</td><td>14,8%</td><td>da 8,7 a 24,1%</td><td style="color: #F0E442;">da tenere d&#x27;occhio</td></tr>
+<tr><th scope="row">W</th><td>10 su 66</td><td>15,2%</td><td>da 8,4 a 25,7%</td><td style="color: #E69F00;">debole</td></tr>
+<tr><th scope="row">K</th><td>10 su 76</td><td>13,2%</td><td>da 7,3 a 22,6%</td><td style="color: #F0E442;">da tenere d&#x27;occhio</td></tr>
+<tr><th scope="row">Y</th><td>10 su 81</td><td>12,3%</td><td>da 6,8 a 21,3%</td><td style="color: #F0E442;">da tenere d&#x27;occhio</td></tr>
+<tr><th scope="row">0</th><td>11 su 100</td><td>11,0%</td><td>da 6,3 a 18,6%</td><td style="color: #F0E442;">da tenere d&#x27;occhio</td></tr>
+<tr><th scope="row">5</th><td>10 su 92</td><td>10,9%</td><td>da 6,0 a 18,9%</td><td style="color: #F0E442;">da tenere d&#x27;occhio</td></tr>
+<tr><th scope="row">R</th><td>10 su 92</td><td>10,9%</td><td>da 6,0 a 18,9%</td><td style="color: #F0E442;">da tenere d&#x27;occhio</td></tr>
+<tr><th scope="row">X</th><td>8 su 72</td><td>11,1%</td><td>da 5,7 a 20,4%</td><td style="color: #F0E442;">da tenere d&#x27;occhio</td></tr>
+<tr><th scope="row">6</th><td>11 su 123</td><td>8,9%</td><td>da 5,1 a 15,3%</td><td style="color: #F0E442;">da tenere d&#x27;occhio</td></tr>
+<tr><th scope="row">4</th><td>10 su 110</td><td>9,1%</td><td>da 5,0 a 15,9%</td><td style="color: #F0E442;">da tenere d&#x27;occhio</td></tr>
+<tr><th scope="row">3</th><td>10 su 118</td><td>8,5%</td><td>da 4,7 a 14,9%</td><td style="color: #F0E442;">da tenere d&#x27;occhio</td></tr>
+<tr><th scope="row">O</th><td>7 su 74</td><td>9,5%</td><td>da 4,7 a 18,3%</td><td style="color: #F0E442;">da tenere d&#x27;occhio</td></tr>
+<tr><th scope="row">G</th><td>8 su 89</td><td>9,0%</td><td>da 4,6 a 16,7%</td><td style="color: #F0E442;">da tenere d&#x27;occhio</td></tr>
+<tr><th scope="row">N</th><td>6 su 82</td><td>7,3%</td><td>da 3,4 a 15,1%</td><td style="color: #F0E442;">da tenere d&#x27;occhio</td></tr>
+<tr><th scope="row">C</th><td>5 su 71</td><td>7,0%</td><td>da 3,0 a 15,4%</td><td style="color: #F0E442;">da tenere d&#x27;occhio</td></tr>
+<tr><th scope="row">M</th><td>5 su 90</td><td>5,6%</td><td>da 2,4 a 12,4%</td><td style="color: #F0E442;">da tenere d&#x27;occhio</td></tr>
+<tr><th scope="row">E</th><td>4 su 69</td><td>5,8%</td><td>da 2,3 a 14,0%</td><td style="color: #F0E442;">da tenere d&#x27;occhio</td></tr>
+<tr><th scope="row">T</th><td>3 su 74</td><td>4,1%</td><td>da 1,4 a 11,3%</td><td style="color: #56B4E9;">solido</td></tr>
+<tr><th scope="row">A</th><td>3 su 83</td><td>3,6%</td><td>da 1,2 a 10,1%</td><td style="color: #56B4E9;">solido</td></tr>
+</tbody>
+</table>
+</main>
+</body>
+</html>

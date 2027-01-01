@@ -5824,3 +5824,39 @@ Elenco delle parole copiate male:
 	(98) TX: FONDERIA, RX: FONDERAI, DIF: AA;
 Nota: nessuna
 Fine del rapporto.
+
+Esercizio di ricezione #42 eseguito il 2027/01/01 alle 20:32 minuti:
+In questa sessione #42, ti ho inviato 19 Misto (Lettere, Numeri, Lettere e numeri) e ne hai ricevuti 12: 63.2%
+	6 di questi sono stati ricevuti al primo ascolto: 50.0%
+	mentre 6 Misto (Lettere, Numeri, Lettere e numeri) al secondo tentativo: 50.0%.
+Durante la sessione, la tua velocità minima è stata 40.00, la massima di 49.00: pari ad una variazione di 9.00 WPM.
+	La velocità media di ricezione è di: 43.83 WPM.
+Carattere: errori = Intervallo di Confidenza Errore (Wilson)    'D': 2 errori su 2 invii. Tasso errore stimato: [34.2% - 100.0%]    '5': 1 errori su 3 invii. Tasso errore stimato: [6.1% - 79.2%]    '9': 1 errori su 2 invii. Tasso errore stimato: [9.5% - 90.5%]    'F': 1 errori su 2 invii. Tasso errore stimato: [9.5% - 90.5%]    'K': 1 errori su 2 invii. Tasso errore stimato: [9.5% - 90.5%]    'W': 1 errori su 1 invii. Tasso errore stimato: [20.7% - 100.0%]
+
+Errori totali: 7 su 38 = 18.42%
+Caratteri mai sbagliati: 0 2 3 4 6 7 8 A H J L M N T X Y Z
+Elenco delle parole copiate male:
+	(1) TX: KF, RX: KL, DIF: F;
+	(3) TX: JK, RX: JP, DIF: K;
+	(9) TX: YD, RX: YB, DIF: D;
+	(15) TX: 8W, RX: 8E, DIF: W;
+	(16) TX: 93, RX: 83, DIF: 9;
+	(17) TX: HD, RX: HB, DIF: D;
+	(19) TX: 55, RX: 5H, DIF: 5;
+Nota: nessuna
+Fine del rapporto.
+
+Esercizio di ricezione #44 eseguito il 2027/01/01 alle 20:42 minuti:
+In questa sessione #44, ti ho inviato 45 Custom e ne hai ricevuti 43: 95.6%
+	41 di questi sono stati ricevuti al primo ascolto: 95.3%
+	mentre 2 Custom al secondo tentativo: 4.7%.
+Durante la sessione, la tua velocità minima è stata 11.00, la massima di 52.00: pari ad una variazione di 41.00 WPM.
+	La velocità media di ricezione è di: 31.21 WPM.
+Carattere: errori = Intervallo di Confidenza Errore (Wilson)    'B': 1 errori su 15 invii. Tasso errore stimato: [1.2% - 29.8%]    'C': 1 errori su 12 invii. Tasso errore stimato: [1.5% - 35.4%]
+
+Errori totali: 2 su 45 = 4.44%
+Caratteri mai sbagliati: A
+Elenco delle parole copiate male:
+	(1) TX: B, RX: C, DIF: B;
+	(11) TX: C, RX: B, DIF: C;Nota: manu
+Fine del rapporto.
