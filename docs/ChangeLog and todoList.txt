@@ -2,6 +2,8 @@ CWapu WHATSNEW AND TODO
 Cio' che resta da fare sta fra le issue aperte del repository, non qui.
 
 ChangeLog:
+	8.2.1 (2027-01-01)
+		+ Con il Farnsworth impostato, l'esercizio di ricezione riporta la velocità dei caratteri, nel prompt e nel rapporto di fine sessione, issue 23. Fino alla 8.2.0 riportava il Farnsworth: con .fw 8 e i caratteri che salivano da 20 a 29, minima, massima e media dicevano 8; adesso dicono 20, 29 e 24,50. Il primo numero del prompt resta la velocità dell'ultimo item trasmesso, con il Farnsworth e senza. Senza Farnsworth non cambia niente, e con il Farnsworth l'esercizio continua a non lasciare tracce su disco. La correzione è di wy6692, PR 25, con i ritocchi di Gabriele Battaglia (IZ4APU) & Yanez (Claude Opus 5.6, UltraCode).
 	8.2.0 (2026-12-17)
 		+ Il menu principale e' in ordine d'uso, issue 24: nell'elenco di m e nelle lettere suggerite dal prompt i comandi usati piu' spesso vengono per primi, e a parita' l'ordine e' alfabetico. L'ordine segue le abitudini recenti, perche' a ogni scelta i conti degli altri comandi calano un poco, e resta nelle impostazioni. m e q non contano e stanno sotto i comandi usati. Serve GBUtils con menu alla 5.4.0. Scelte di Gabriele del 17 dicembre 2026.
 	8.1.2 (2026-11-14)

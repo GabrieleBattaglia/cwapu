@@ -156,8 +156,8 @@ if RIORDINO[1]:
     print(_("Non spostati, perché nella sottocartella c'è già un file con lo stesso nome: {elenco}.").format(elenco=", ".join(RIORDINO[1])))
 
 # QC Costanti
-VERSION = "8.2.0"
-RELEASE_DATE = "2026-12-17"
+VERSION = "8.2.1"
+RELEASE_DATE = "2027-01-01"
 # Tetto unico della velocita' per tutta l'applicazione, uguale a quello che
 # CWzator V10 accetta. Prima ce n'erano quattro diversi, e il piu' basso, 85,
 # era quello che chi riceve veloce incontrava per primo.
@@ -3608,8 +3608,6 @@ def Rxing():
             print(_("Errore: Impossibile generare item per l'esercizio con le selezioni attuali. Controlla le impostazioni del menu Rx."))
             break
         pitch = random.randint(250, 1050)
-        if farnsworth_impostato():
-            rwpm = float(overall_speed)
         avg_wpm_display = average_rwpm / len(callsget) if len(callsget) else rwpm
         prompt = _("S{sessions}-#{calls} - WPM{rwpm:.2f}/{avg_wpm_display:.2f} - +{correct_count}/-{wrong_count}> ").format(
             avg_wpm_display=avg_wpm_display, correct_count=len(callsget), wrong_count=len(callswrong), sessions=numero_sessione, calls=calls, rwpm=rwpm

@@ -174,14 +174,18 @@ class TestConFarnsworth:
         assert "8.00" not in uscita
 
     def test_con_velocita_variabile_il_rapporto_segue_i_caratteri(self, monkeypatch, tmp_path, capsys):
-        """Issue 23: a velocita' variabile con Farnsworth attivo i caratteri salgono da 20 a 29 WPM."""
+        """Issue 23: a velocita' variabile con Farnsworth attivo i caratteri salgono da 20 a 29 WPM.
+        Il primo numero del prompt e' dell'ultimo item trasmesso, come dice il
+        manuale al punto 5.7, con il Farnsworth e senza."""
         uscita, _, domande = esercizio(monkeypatch, tmp_path, capsys, farnsworth=8, velocita_variabile=True)
         prompt_item = [d["prompt"] for d in domande if d["kind"] == "s" and "WPM" in d["prompt"]]
         assert "WPM20.00/" in prompt_item[0]
-        assert "WPM21.00/" in prompt_item[1]
-        assert "WPM29.00/" in prompt_item[9]
+        assert "WPM20.00/" in prompt_item[1]
+        assert "WPM28.00/" in prompt_item[9]
         assert "velocità minima è stata 20.00, la massima di 29.00: pari ad una variazione di 9.00 WPM" in uscita
         assert "velocità media di ricezione è di: 24.50 WPM" in uscita
+        _, _, senza = esercizio(monkeypatch, tmp_path, capsys, farnsworth=0, velocita_variabile=True)
+        assert [d["prompt"] for d in senza if d["kind"] == "s" and "WPM" in d["prompt"]] == prompt_item
 
     def test_anche_dopo_ripetizione_riporta_la_velocita_dei_caratteri(self, monkeypatch, tmp_path, capsys):
         """Issue 23: chiedere la ripetizione di un item non deve far tornare il Farnsworth nel prompt o nel rapporto."""
