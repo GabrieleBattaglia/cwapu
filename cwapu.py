@@ -704,6 +704,19 @@ def farnsworth_impostato():
     return bool(overall_farnsworth)
 
 
+def velocita_riportata_rx(velocita_caratteri, rwpm_motore):
+    """La velocita' che l'esercizio di ricezione mostra e conta nel rapporto.
+
+    Senza Farnsworth e' quella effettiva misurata dal motore con i pesi di
+    adesso; con il Farnsworth attivo e' la velocita' dei caratteri, perche'
+    quella effettiva resta ferma sul Farnsworth mentre i caratteri salgono e
+    scendono (issue 23).
+    """
+    if farnsworth_impostato():
+        return float(velocita_caratteri)
+    return rwpm_motore
+
+
 def pavimento_ammesso(farnsworth, wpm, l, s, p):
     """La velocita' dei caratteri piu' bassa a cui questo Farnsworth e' ancora ammesso.
 
@@ -3595,11 +3608,14 @@ def Rxing():
             print(_("Errore: Impossibile generare item per l'esercizio con le selezioni attuali. Controlla le impostazioni del menu Rx."))
             break
         pitch = random.randint(250, 1050)
+        if farnsworth_impostato():
+            rwpm = float(overall_speed)
         avg_wpm_display = average_rwpm / len(callsget) if len(callsget) else rwpm
         prompt = _("S{sessions}-#{calls} - WPM{rwpm:.2f}/{avg_wpm_display:.2f} - +{correct_count}/-{wrong_count}> ").format(
             avg_wpm_display=avg_wpm_display, correct_count=len(callsget), wrong_count=len(callswrong), sessions=numero_sessione, calls=calls, rwpm=rwpm
         )
-        _plo, rwpm = suona(qrz_to_send, pitch=pitch)
+        _plo, rwpm_motore = suona(qrz_to_send, pitch=pitch)
+        rwpm = velocita_riportata_rx(overall_speed, rwpm_motore)
         wait_start_1 = dt.datetime.now()
         guess = dgt(prompt=prompt, kind="s", smin=0, smax=64)
         wait_end_1 = dt.datetime.now()
@@ -3617,7 +3633,8 @@ def Rxing():
             prompt = _("S{sessions}-#{calls} - WPM{rwpm:.2f}/{:.2f} - +{}/-{} - {prompt_indicator}").format(
                 average_rwpm / len(callsget) if len(callsget) else rwpm, len(callsget), len(callswrong), sessions=numero_sessione, calls=calls, rwpm=rwpm, prompt_indicator=prompt_indicator
             )
-            _plo, rwpm = suona(qrz_to_send, pitch=pitch)
+            _plo, rwpm_motore = suona(qrz_to_send, pitch=pitch)
+            rwpm = velocita_riportata_rx(overall_speed, rwpm_motore)
             wait_start_2 = dt.datetime.now()
             new_guess = dgt(prompt=prompt, kind="s", smin=0, smax=64)
             wait_end_2 = dt.datetime.now()
